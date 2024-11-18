@@ -12,6 +12,10 @@ export async function isIfunnyImage(image: Buffer | ArrayBuffer | Uint8Array | U
         return false
     }
 
+    if (metadata.width < 140 || metadata.height < 20) {
+        return false
+    }
+
     let extracted = img.extract({
         left: metadata.width - 140,
         top: metadata.height - 20,
