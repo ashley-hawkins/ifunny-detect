@@ -12,6 +12,7 @@
   "author": "",
   "license": "LGPL-3.0",
   "dependencies": {
+    "canvas": "^2.11.2",
     "resemblejs": "^5.0.0",
     "sharp": "^0.33.5"
   },
